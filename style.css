@@ -1,0 +1,35 @@
+/* style.css 
+  Zusätzliche Stile und LTR/RTL-Logik
+*/
+
+/* Standard (LTR) - z.B. Deutsch
+  Reihenfolge: Menü (links), Inhalt (rechts)
+*/
+@media (min-width: 992px) { /* 992px = Bootstrap 'lg' Breakpoint */
+  #local-menu {
+    order: 1; /* Menü */
+  }
+  #main-content {
+    order: 2; /* Inhalt */
+  }
+}
+
+/* RTL-Anpassung - z.B. Arabisch
+  Wird aktiv, wenn <html dir="rtl"> gesetzt ist.
+  Reihenfolge: Inhalt (links), Menü (rechts)
+*/
+:root[dir="rtl"] @media (min-width: 992px) {
+  #local-menu {
+    order: 2; /* Menü rückt nach rechts */
+  }
+  #main-content {
+    order: 1; /* Inhalt rückt nach links */
+  }
+}
+
+/* Kleinere Anpassungen für die Ausgabe-Box */
+#text-output {
+    white-space: pre-wrap; /* Sorgt für Zeilenumbrüche im <pre> Tag */
+    word-wrap: break-word; /* Bricht lange Wörter um */
+    min-height: 100px;
+}

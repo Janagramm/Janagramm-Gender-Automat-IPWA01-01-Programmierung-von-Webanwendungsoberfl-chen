@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text-Gender-Tool</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.0/css/bulma.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="navbar"></div>
+
+    <section class="section">
+        <div class="container">
+            <div class="columns">
+                
+                <aside class="column is-one-quarter" id="local-menu">
+                    <nav class="menu">
+                        <p class="menu-label">
+                            Lokales Menü
+                        </p>
+                        <ul class="menu-list">
+                            <li class="is-active"><a>Beispieltext 1</a></li>
+                            <li><a>Beispieltext 2</a></li>
+                            <li><a>Beispieltext 3</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+
+                <main class="column" id="main-content">
+                    <h1 class="title">Text-Gender-Tool</h1>
+                    <h2 class="subtitle">
+                        Geben Sie Ihren Text ein, um ihn gender-inklusiv(er) zu gestalten.
+                    </h2>
+                    
+                    <div class="field">
+                        <label class="label" for="text-input">Ihr Text:</label>
+                        <div class="control">
+                            <textarea class="textarea" id="text-input" rows="8"></textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="field">
+                        <div class="control">
+                            <button class="button is-primary" id="gender-button">Text jetzt gendern</button>
+                        </div>
+                    </div>
+                    
+                    <hr>
+                    
+                    <h3 class="title is-4">Ergebnis:</h3>
+                    <pre id="text-output">Das Ergebnis wird hier angezeigt...</pre>
+                </main>
+            </div> 
+        </div> 
+    </section>
+
+
+    <footer id="footer"></footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
